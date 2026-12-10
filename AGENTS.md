@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Frontend only by the owner's choice: no server functions, database or sign-in. All AI calls go through `src/lib/ai/service.ts` (`generate`), which uses the connection the user saved in the browser. Why: one place to swap providers and handle errors.
+- Never add simulated or canned AI output; when no connection is set, show the "requires an API connection" notice. Why: owner requirement.
+- Tool prompts live in `src/lib/ai/prompts.ts`. Why: structured prompts stay reviewable in one file.
+- Browser persistence goes through `useStored`/`writeStored` in `src/lib/store.ts` with module-level fallbacks. Why: SSR-safe and keeps screens in sync.
