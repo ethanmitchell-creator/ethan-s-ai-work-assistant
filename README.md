@@ -70,20 +70,20 @@ for desktop, tablet, and mobile screens.
   -----------------------------------------------------------------------
   Technology / Tool                   Purpose
   ----------------------------------- -----------------------------------
-  React                               Building the user interface
+ - React                         -      Building the user interface
 
-  TypeScript                          Type-safe application development
+ - TypeScript                    -      Type-safe application development
 
-  Tailwind CSS                        Styling and responsive layouts
+ - Tailwind CSS                  -      Styling and responsive layouts
 
-  Lovable                             AI-assisted application development
+ - Lovable                        -     AI-assisted application development
 
-  Browser localStorage                Optional local persistence in the
+ - Browser localStorage           -     Optional local persistence in the
                                       browser
 
-  Git and GitHub                      Version control and project hosting
+ - Git and GitHub                  -    Version control and project hosting
 
-  AI provider API                     Optional connection for live
+  AI provider API                 -    Optional connection for live
                                       AI-generated responses
   -----------------------------------------------------------------------
 
@@ -131,6 +131,9 @@ npm install
 ``` bash
 npm run dev
 ```
+*Author: https://github.com/ethanmitchell-creator
+
+Link/URL address: https://workday-insight-companion.lovable.app/
 
 Open the local address shown in your terminal (commonly
 `http://localhost:5173`) in your browser.
