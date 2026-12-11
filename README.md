@@ -1,65 +1,220 @@
-# Ethan's AI Work Assistant
+# AI Workplace Productivity Assistant
 
-Build a modern, responsive SaaS web application called **AI Workplace Productivity Assistant**.
+A modern, responsive web application designed to help professionals
+organise workplace tasks with AI-assisted tools. The application brings
+meeting summaries, research assistance, and an interactive workplace
+chatbot together in one simple dashboard.
 
-**Purpose:** Help professionals improve workplace productivity using AI-powered tools.
+> **Project status:** Frontend MVP. Live AI responses require an AI
+> provider API connection. Without that connection, the interface can be
+> explored, but the application should not present sample or simulated
+> content as real AI-generated output.
 
-**Design:**
-- Clean, modern professional dashboard.
-- Light green, white and orange colour palette.
-- Sidebar navigation with icons.
-- Responsive desktop, tablet and mobile layouts.
-- Modern cards, rounded corners, subtle shadows and clear typography.
+## Project Overview
 
-**Main Features:**
+The **AI Workplace Productivity Assistant** is designed to reduce time
+spent on routine workplace activities. Users can enter meeting notes,
+research topics or article text, and workplace questions through a clean
+dashboard.
 
-1. **Dashboard:** Welcome screen, productivity overview, quick-access tools and recent activity.
+The project focuses on a straightforward user experience, reusable
+interface components, editable results, and a responsive layout suitable
+for desktop, tablet, and mobile screens.
 
-2. **Meeting Notes Summarizer:** Accept lengthy meeting notes and generate intelligent summaries, key decisions, action items, assigned responsibilities and deadlines.
+## Features Implemented
 
-3. **AI Research Assistant:** Accept topics, text or website URLs. Generate detailed research summaries, key insights, recommendations and important findings.
+### Dashboard
 
-4. **AI Chatbot:** Interactive workplace assistant that answers questions, helps with writing, brainstorming, planning and workplace problem-solving.
+-   Modern SaaS-style dashboard.
+-   Sidebar navigation between the main productivity tools.
+-   Responsive layout for different screen sizes.
+-   Quick access to the application's main features.
 
-**Functionality:**
-- AI-generated, context-aware responses, not generic placeholder text.
-- Use structured AI prompts for each tool.
-- Editable AI-generated results.
-- Copy and download generated outputs.
-- Loading indicators and clear error messages.
-- Example prompts to guide users.
-- Save recent results locally using browser localStorage.
+### Meeting Notes Summarizer
 
-**Technical Requirements:**
-- Frontend only. No backend, database, authentication or server.
-- Use React, TypeScript and Tailwind CSS.
-- Use local browser storage for basic persistence.
-- Keep the application lightweight and easy to maintain.
-- Do not require paid integrations.
+-   Input area for lengthy meeting notes.
+-   Structured summary output.
+-   Sections for key decisions, action items, responsibilities, and
+    deadlines.
+-   Editable generated results.
 
-**AI Integration:** Create a reusable AI service layer that can connect to an external AI API through a user-provided API key. Do not hardcode API keys. If no API is configured, clearly explain that live AI generation requires an API connection. Do not pretend simulated responses are real AI-generated content.
+### AI Research Assistant
 
-**Responsible AI:** Include a disclaimer explaining that AI outputs may contain inaccuracies and should be reviewed before professional use.
+-   Input for a research topic, pasted text, or an article URL.
+-   Structured research summaries.
+-   Key insights, findings, and recommendations.
+-   Editable results.
 
-Make all navigation, buttons, input fields and editing features functional. Prioritise a polished, usable MVP over unnecessary features.
+### AI Workplace Chatbot
 
-This project was built with [Lovable](https://lovable.dev).
+-   Chat-style interface for workplace questions and prompts.
+-   Assistance with writing, brainstorming, planning, and
+    problem-solving.
+-   Context-aware responses when connected to a supported AI service.
 
-## Build with Lovable
+### General Usability
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/3d06aaa9-1ec9-402d-ad1c-21a2846c17b9).
+-   Copy and download options for results, where implemented.
+-   Loading and error states for AI requests.
+-   Example prompts to help users get started.
+-   Local browser storage for recent activity, where implemented.
+-   Responsible AI disclaimer reminding users to review AI outputs.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+> **Implementation note:** Update this section to match the features
+> that are working in your current build. A frontend screen or sample
+> response does not by itself mean that live AI generation is
+> implemented.
 
-## Development
+## Technologies and Tools Used
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+  -----------------------------------------------------------------------
+  Technology / Tool                   Purpose
+  ----------------------------------- -----------------------------------
+  React                               Building the user interface
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+  TypeScript                          Type-safe application development
+
+  Tailwind CSS                        Styling and responsive layouts
+
+  Lovable                             AI-assisted application development
+
+  Browser localStorage                Optional local persistence in the
+                                      browser
+
+  Git and GitHub                      Version control and project hosting
+
+  AI provider API                     Optional connection for live
+                                      AI-generated responses
+  -----------------------------------------------------------------------
+
+*Keep only the technologies and tools actually used in your final
+implementation.*
+
+## Setup Instructions
+
+### Prerequisites
+
+Install the following before starting:
+
+-   [Node.js](https://nodejs.org/) (use a version compatible with the
+    project dependencies).
+-   npm (included with Node.js), or another package manager supported by
+    the project.
+-   [Git](https://git-scm.com/) (optional, for cloning and version
+    control).
+
+### 1. Clone the repository
+
+Replace `YOUR-USERNAME` and `YOUR-REPOSITORY` with your GitHub username
+and repository name.
+
+``` bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+```
+
+### 2. Open the project folder
+
+``` bash
+cd YOUR-REPOSITORY
+```
+
+### 3. Install dependencies
+
+If the project contains a `package-lock.json`, run:
+
+``` bash
+npm install
+```
+
+### 4. Start the development server
+
+``` bash
 npm run dev
 ```
+
+Open the local address shown in your terminal (commonly
+`http://localhost:5173`) in your browser.
+
+> If the project uses a different framework or start command, follow the
+> scripts defined in its `package.json`.
+
+## AI Configuration
+
+Live AI functionality requires a connection to an AI provider.
+
+1.  Choose an AI provider that offers an API suitable for your project.
+2.  Obtain an API key from the provider.
+3.  Configure the integration according to the provider's documentation
+    and your application's architecture.
+4.  Test each AI tool with sample meeting notes, research content, and
+    workplace questions.
+
+**Security:** Do not commit API keys, passwords, or other secrets to
+GitHub. Do not expose a private API key in frontend code. A secure
+server-side component or provider-supported secure integration is
+normally required to protect private keys. If the project must remain
+strictly frontend-only, use only an integration method that explicitly
+supports safe browser-side access and understand its limitations.
+
+## Responsible AI Disclaimer
+
+AI-generated content may be inaccurate, incomplete, outdated, or
+misleading. Users should verify important facts, dates, decisions,
+recommendations, and action items before relying on or sharing generated
+outputs. Do not submit confidential company, employee, customer, or
+personal information unless you are authorised to do so and the AI
+provider's data policies have been reviewed.
+
+## Project Structure
+
+The exact structure depends on the generated application. A typical
+React and TypeScript project may look like this:
+
+``` text
+project-folder/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── services/
+│   ├── App.tsx
+│   └── main.tsx
+├── index.html
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+└── README.md
+```
+
+*This is an example structure. Adjust it to match the actual files in
+your repository.*
+
+## Future Improvements
+
+-   Connect a secure, live AI provider integration.
+-   Add document upload and export options.
+-   Improve conversation history and saved research.
+-   Add custom summary formats and reusable prompt templates.
+-   Add user authentication and cloud storage if a backend is
+    introduced.
+-   Add automated tests and accessibility improvements.
+
+## Contributing
+
+Suggestions and improvements are welcome. To contribute:
+
+1.  Fork the repository.
+2.  Create a branch for your changes.
+3.  Make and test your updates.
+4.  Submit a pull request describing your changes.
+
+## License
+
+No license has been specified yet. Add a `LICENSE` file before
+presenting the project as open source. Until then, all rights are
+reserved by the repository owner by default.
+
+------------------------------------------------------------------------
+
+**Built as a portfolio project** to explore modern frontend development
+and practical AI-assisted workplace productivity.
