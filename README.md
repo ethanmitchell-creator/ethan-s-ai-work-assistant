@@ -1,4 +1,4 @@
-# AI Workplace Productivity Assistant
+# AI Workplace Productivity & Meeting Assistant
 
 A modern, responsive web application designed to help professionals
 organise workplace tasks with AI-assisted tools. The application brings
