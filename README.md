@@ -131,9 +131,12 @@ npm install
 ``` bash
 npm run dev
 ```
-*Author: https://github.com/ethanmitchell-creator
+## Author: 
+https://github.com/ethanmitchell-creator
 
-Link/URL address: https://workday-insight-companion.lovable.app/
+### Link/URL address:
+https://workday-insight-companion.lovable.app/
+``
 
 Open the local address shown in your terminal (commonly
 `http://localhost:5173`) in your browser.
